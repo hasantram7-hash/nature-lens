@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Mathematically clean Lens + Leaf mark centered in 66dp safe zone -->
+    <group
+        android:scaleX="0.148"
+        android:scaleY="0.148"
+        android:translateX="16.11"
+        android:translateY="16.11">
+        <!-- Outer camera lens ring (#174C38) -->
+        <path
+            android:pathData="M256,82 A174,174 0 1,1 255.9,82 Z"
+            android:strokeColor="#174C38"
+            android:strokeWidth="34" />
+        <!-- Inner optical lens rim (#75A987) -->
+        <path
+            android:pathData="M256,114 A142,142 0 1,1 255.9,114 Z"
+            android:strokeColor="#75A987"
+            android:strokeWidth="7"
+            android:strokeAlpha="0.55" />
+        <!-- Subtle optical reflection dot -->
+        <path
+            android:fillColor="#75A987"
+            android:pathData="M158,147 A11,11 0 1,1 157.9,147 Z" />
+        <!-- Integrated leaf upper half (#174C38) -->
+        <path
+            android:fillColor="#174C38"
+            android:pathData="M170,342 C158,242 224,158 344,166 C352,288 268,354 170,342 Z" />
+        <!-- Integrated leaf lower half (#75A987) -->
+        <path
+            android:fillColor="#75A987"
+            android:pathData="M170,342 C240,272 294,218 344,166 C352,288 268,354 170,342 Z" />
+        <!-- Crisp curved midrib and lateral veins -->
+        <path
+            android:pathData="M196,316 Q248,258 308,202"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="11"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M236,274 L224,230"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="8.5"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M262,248 L302,246"
+            android:strokeColor="#FFFFFF"
+            android:strokeWidth="8.5"
+            android:strokeLineCap="round" />
+    </group>
+</vector>

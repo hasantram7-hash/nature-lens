@@ -1,0 +1,6 @@
+{
+  "name": "NatureLens",
+  "description": "Privacy-first plant, tree, flower, leaf, and insect field guide and identifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

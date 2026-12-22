@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">NatureLens</string>
+    <string name="tagline">Offline-first plant &amp; insect field guide</string>
+
+    <!-- Primary 5-tab navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_collection">Collection</string>
+    <string name="nav_history">History</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_title_1">Identify plants &amp; insects offline</string>
+    <string name="onboarding_body_1">Two open-source on-device AI models recognize over 2,100 plants and 1,000 insects directly on your phone—free, fast, and with no account needed.</string>
+    <string name="onboarding_title_2">Private by design</string>
+    <string name="onboarding_body_2">Photos are analyzed locally and never uploaded anywhere. Metadata is stripped before saving. Optional online lookups fetch only public taxonomy names when you turn them on.</string>
+    <string name="onboarding_next">Continue</string>
+    <string name="onboarding_start">Start Exploring</string>
+    <string name="onboarding_skip">Skip</string>
+
+    <!-- Home -->
+    <string name="home_greeting">NatureLens</string>
+    <string name="home_subtitle">On-device plant &amp; insect identifier</string>
+    <string name="home_identify_plant">Identify a Plant</string>
+    <string name="home_identify_plant_sub">2,101 species · On-device AI</string>
+    <string name="home_identify_insect">Identify an Insect</string>
+    <string name="home_identify_insect_sub">1,021 species · On-device AI</string>
+    <string name="home_open_camera">Open Camera</string>
+    <string name="home_choose_gallery">Photo Library</string>
+    <string name="home_recent_title">Recent Identifications</string>
+    <string name="home_collection_preview">Saved Collection</string>
+    <string name="home_daily_discovery">Daily Field Note</string>
+    <string name="home_upcoming_reminders">Care Reminders</string>
+    <string name="home_see_all">See All</string>
+    <string name="home_explore_banner_title">Explore verified species</string>
+    <string name="home_explore_banner_sub">Browse flowers, trees, herbs, butterflies, beetles &amp; more</string>
+    <string name="home_empty_recent">Your recent scans will appear here. All identification runs privately on your device.</string>
+
+    <!-- Identify & Camera -->
+    <string name="identify_mode_plant">Plant</string>
+    <string name="identify_mode_insect">Insect</string>
+    <string name="identify_camera_title">Camera access is optional</string>
+    <string name="identify_camera_body">Allow camera access to scan plants and insects live, or choose an existing photograph from your gallery with zero permissions.</string>
+    <string name="identify_grant_camera">Enable Camera</string>
+    <string name="identify_open_settings">Open Settings</string>
+    <string name="identify_pick_gallery">Choose Photo</string>
+    <string name="identify_shutter_cd">Capture photograph</string>
+    <string name="identify_torch_cd">Toggle flash</string>
+    <string name="identify_framing_hint">Frame one subject in clear, even light</string>
+    <string name="identify_analyzing">Analyzing on device…</string>
+    <string name="identify_analyzing_sub">Running local LiteRT model · Photo stays on your phone</string>
+    <string name="identify_retake">Try Another Photo</string>
+    <string name="identify_use_anyway">Analyze Anyway</string>
+    <string name="identify_exif_stripped">GPS &amp; camera metadata stripped</string>
+    <string name="identify_quality_issue">Image quality tip</string>
+    <string name="identify_result_title">Identification Result</string>
+    <string name="identify_alternatives">Other Possible Matches</string>
+    <string name="identify_model_note">Prediction from on-device %1$s (%2$s). Always verify before acting on toxicity or edibility.</string>
+    <string name="identify_confidence_high">Likely match</string>
+    <string name="identify_confidence_medium">Possible match — compare carefully</string>
+    <string name="identify_confidence_low">Uncertain identification</string>
+    <string name="identify_uncertain_body">This photo could not be matched reliably to a single species in the local model. Try brighter natural light, move closer to a leaf, flower, or wing pattern, and keep one subject centered.</string>
+    <string name="identify_save_to_collection">Save to Collection</string>
+    <string name="identify_saved">Saved</string>
+    <string name="identify_lookup_online">Fetch Public Reference Info</string>
+    <string name="identify_limitations_title">Model Limitations</string>
+    <string name="identify_limitations_body">On-device models cover 2,101 plant species and 1,021 insect species from iNaturalist-derived Google AIY datasets. Rare, cultivated, juvenile, or blurry subjects may fall outside trained classes and return low confidence. Never treat an automated match as 100%% certain.</string>
+
+    <!-- Species Safety & Disclaimers -->
+    <string name="safety_insect_banner">Do not touch or handle unknown insects. Observe safely from a distance.</string>
+    <string name="safety_toxicity_title">Toxicity Caution</string>
+    <string name="safety_disease_note">NatureLens does not diagnose plant diseases automatically. Inspect leaves closely and consult a local agricultural extension for serious symptoms.</string>
+    <string name="info_unavailable">Not available in bundled reference</string>
+    <string name="section_prediction">Model Prediction</string>
+    <string name="section_reference">Verified Reference</string>
+    <string name="section_care">Care Guidance</string>
+    <string name="section_ecology">Ecology &amp; Life Cycle</string>
+    <string name="section_notes">Personal Notes</string>
+    <string name="section_reminders">Care Reminders</string>
+    <string name="section_sources">Sources &amp; Attribution</string>
+
+    <!-- Explore -->
+    <string name="explore_title">Explore</string>
+    <string name="explore_search_hint">Search bundled or GBIF species…</string>
+    <string name="explore_online_search">Search GBIF Live</string>
+    <string name="explore_offline_note">Offline — browsing verified bundled species</string>
+
+    <!-- Collection -->
+    <string name="collection_title">My Collection</string>
+    <string name="collection_search_hint">Search saved items &amp; notes…</string>
+    <string name="collection_empty_title">No saved specimens yet</string>
+    <string name="collection_empty_body">Save an identification or bookmark any species from Explore to build your private field collection.</string>
+    <string name="collection_new">New Group</string>
+    <string name="collection_export_json">Export JSON</string>
+    <string name="collection_export_csv">Export CSV</string>
+
+    <!-- History -->
+    <string name="history_title">History</string>
+    <string name="history_search_hint">Search past scans…</string>
+    <string name="history_empty_title">No scans recorded</string>
+    <string name="history_empty_body">Every plant and insect scan stays in your private device history until you clear it.</string>
+    <string name="history_clear_all">Clear History</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="settings_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_privacy">Privacy &amp; Network</string>
+    <string name="settings_online_enrichment">Optional Public Lookups</string>
+    <string name="settings_online_enrichment_sub">Allow manual GBIF &amp; Wikipedia text lookups using species names only (never sends photos)</string>
+    <string name="settings_models">On-Device AI Models</string>
+    <string name="settings_data">Storage &amp; Data</string>
+    <string name="settings_clear_cache">Clear Reference Cache</string>
+    <string name="settings_delete_all">Delete All Personal Data</string>
+    <string name="settings_export">Export Personal Data</string>
+    <string name="settings_about">About NatureLens</string>
+    <string name="settings_licenses">Open-Source Licenses</string>
+    <string name="settings_privacy_policy">Privacy Policy</string>
+    <string name="settings_feedback">Send Feedback</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_close">Close</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_done">Done</string>
+    <string name="action_add_reminder">Add Reminder</string>
+    <string name="back_cd">Navigate back</string>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <title>NatureLens Logo Mark (Black Background)</title>
+  <rect width="512" height="512" rx="112" fill="#0A0C0B" />
+  <circle cx="256" cy="256" r="174" stroke="#75A987" stroke-width="34" fill="none" />
+  <circle cx="158" cy="158" r="11" fill="#E8F3EC" />
+  <circle cx="256" cy="256" r="142" stroke="#174C38" stroke-width="7" fill="none" opacity="0.85" />
+  <path
+    d="M170 342 C158 242, 224 158, 344 166 C352 288, 268 354, 170 342 Z"
+    fill="#174C38" />
+  <path
+    d="M170 342 C240 272, 294 218, 344 166 C352 288, 268 354, 170 342 Z"
+    fill="#75A987" />
+  <path
+    d="M196 316 Q248 258 308 202"
+    stroke="#0A0C0B"
+    stroke-width="11"
+    stroke-linecap="round"
+    fill="none" />
+  <path
+    d="M236 274 L224 230"
+    stroke="#0A0C0B"
+    stroke-width="8.5"
+    stroke-linecap="round"
+    fill="none" />
+  <path
+    d="M262 248 L302 246"
+    stroke="#0A0C0B"
+    stroke-width="8.5"
+    stroke-linecap="round"
+    fill="none" />
+</svg>
